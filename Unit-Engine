@@ -6755,7 +6755,7 @@
           cbs.forEach(function (f) { try { f(); } catch (e) {} });
         }
 
-        fetch("https://fntd2.com/all_units.json", { cache: "no-store" })
+        fetch("https://fntd2.com/fntd2/all_units.json", { cache: "no-store" })
           .then(function (r) { return r.json(); })
           .then(function (json) {
             var map = {};

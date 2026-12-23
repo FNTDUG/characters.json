@@ -1519,8 +1519,8 @@ text-overflow:ellipsis;
 <audio id="glitchOnSound" preload="auto"><source src="https://sounds.fntduserguide.com/glitchon.mov" type="audio/mpeg"></audio>
 <audio id="glitchOffSound" preload="auto"><source src="https://sounds.fntduserguide.com/glitchoff.mov" type="audio/mpeg"></audio>
 
-<script src="https://cdn.jsdelivr.net/npm/lz-string@1.4.4/libs/lz-string.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lz-string@1.4.4/libs/lz-string.min.js" integrity="sha384-+pWnyi8LtZx+cgXfD2arWgUX7pHIaEL215cEPPk9WrsegNlgvDL9DNjaqsceQq6o" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" integrity="sha384-ZZ1pncU3bQe8y31yfZdMFdSpttDoPmOZg2wguVK9almUodir1PghgT0eY7Mrty8H" crossorigin="anonymous"></script>
   
 <script>
 function toggleSideMenu(side, ev){ if(ev){ev.stopPropagation();} var menu=document.getElementById(side+'TitleMenu'); if(!menu)return; var isOpen=menu.classList.contains('open'); document.querySelectorAll('.side-title-menu.open').forEach(function(m){m.classList.remove('open');}); if(!isOpen)menu.classList.add('open'); }
@@ -1922,7 +1922,7 @@ function ueVDLoad(cb) {
 
   window.__ueVD.loading = true;
 
-  fetch("https://fntd2.com/all_units.json", { cache: "no-store" })
+  fetch("https://fntd2.com/fntd2/all_units.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
     .then(function (json) {
       var mapUnits = {};

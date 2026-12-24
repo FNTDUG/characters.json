@@ -198,7 +198,7 @@
       tabs[x.key].tabIndex = on ? 0 : -1;
     });
     grid.setAttribute('aria-labelledby', 'lt-tab-' + mode);
-    about.textContent = (note + (any ? '' : ' Rankings are still being decided.')).trim();
+    about.textContent = (note + (any ? '' : '')).trim();
     var list = grid.firstChild;
     list.textContent = '';
     list.classList.toggle('is-new', animate);

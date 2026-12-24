@@ -5,7 +5,7 @@
   var cfg = {
     "updated": "",
     "lists": {
-      "general": [
+      "general": ["Black Ice Freddy"
       ],
       "starter": [
       ],

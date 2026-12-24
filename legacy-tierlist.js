@@ -5,7 +5,7 @@
   var cfg = {
     "updated": "",
     "lists": {
-      "general": ["Black Ice Freddy"
+      "overall": ["Black Ice Freddy"
       ],
       "starter": [
       ],
@@ -13,7 +13,7 @@
       ]
     },
     "enchants": {
-      "general": {
+      "overall": {
       },
       "starter": {
       },
@@ -21,7 +21,7 @@
       }
     },
     "msg": {
-      "general": {
+      "overall": {
       },
       "starter": {
       },
@@ -29,7 +29,7 @@
       }
     },
     "notes": {
-      "general": "The best units overall.",
+      "overall": "The best units overall.",
       "starter": "The best units to place first.",
       "endgame": "The best units for late waves."
     }
@@ -37,7 +37,7 @@
 
   var SIZE = 10;
   var LISTS = [
-    { key: 'general', name: 'General' },
+    { key: 'overall', name: 'overall' },
     { key: 'starter', name: 'Starter' },
     { key: 'endgame', name: 'Endgame' }
   ];
@@ -122,7 +122,7 @@
   };
   var BASE = '/fntd-legacy/tierlist';
   var CAMERA = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M2 7h5l2-3h6l2 3h5v13H2z"></path><circle cx="12" cy="13" r="4"></circle></svg>';
-  var byName = {}, enchants = {}, lists = {}, mode = 'general', animate = false;
+  var byName = {}, enchants = {}, lists = {}, mode = 'overall', animate = false;
   var board, tabs = {}, about, grid;
 
   function el(tag, cls, text) {
@@ -211,7 +211,7 @@
     animate = true;
     draw();
     if (focus) tabs[key].focus();
-    try { history.replaceState(null, '', BASE + (key === 'general' ? '' : '/' + key) + location.search); } catch (e) { }
+    try { history.replaceState(null, '', BASE + (key === 'overall' ? '' : '/' + key) + location.search); } catch (e) { }
   }
 
   function withShot(done) {

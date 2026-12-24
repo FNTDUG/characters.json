@@ -7,7 +7,7 @@
       "Freddy"
     ],
     "attackType": "Single",
-    "placements": 8,
+    "placements": 5,
     "obtainment": "50% Chance from Summons<br>Uncommon Present (50%)",
     "levels": [
       {
@@ -48,7 +48,7 @@
     "typeTags": [
       "Chica"
     ],
-    "attackType": "Explosion",
+    "attackType": "Circle AOE 10",
     "placements": 3,
     "obtainment": "50% Chance from Summons<br>Uncommon Present (50%)",
     "levels": [
@@ -90,7 +90,7 @@
     "typeTags": [
       "Foxy"
     ],
-    "attackType": "Melee",
+    "attackType": "Line AOE 5",
     "placements": 5,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
     "levels": [
@@ -132,36 +132,36 @@
     "typeTags": [
       "Bonnie"
     ],
-    "attackType": "Continuous",
+    "attackType": "Single",
     "placements": 3,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
     "levels": [
       {
         "level": 1,
-        "damage": 10,
+        "damage": 34,
         "range": 18,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 7500
       },
       {
         "level": 2,
         "damage": 15,
         "range": 20,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 15000
       },
       {
         "level": 3,
         "damage": 20,
         "range": 23,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 25000
       },
       {
         "level": 4,
-        "damage": 25,
+        "damage": 85,
         "range": 26,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 35000
       }
     ],
@@ -218,7 +218,7 @@
       "Foxy",
       "Withered"
     ],
-    "attackType": "Dual",
+    "attackType": "Single",
     "placements": 3,
     "obtainment": "Exclusive Present 1 (35%)",
     "levels": [
@@ -261,36 +261,36 @@
       "Freddy",
       "Withered"
     ],
-    "attackType": "Continuous",
+    "attackType": "Single",
     "placements": 3,
     "obtainment": "Exclusive Present 1 (4.5%)",
     "levels": [
       {
         "level": 1,
-        "damage": 14,
+        "damage": 48,
         "range": 15,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 5000
       },
       {
         "level": 2,
         "damage": 18,
         "range": 15,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 10000
       },
       {
         "level": 3,
         "damage": 25,
         "range": 20,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 15000
       },
       {
         "level": 4,
-        "damage": 30,
+        "damage": 102,
         "range": 20,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 25000
       }
     ],
@@ -312,28 +312,28 @@
         "level": 1,
         "damage": 25,
         "range": 22,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 20000
       },
       {
         "level": 2,
         "damage": 30,
         "range": 28,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 35000
       },
       {
         "level": 3,
         "damage": 40,
         "range": 32,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 50000
       },
       {
         "level": 4,
         "damage": 50,
         "range": 35,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 70000
       }
     ],
@@ -361,13 +361,13 @@
       "Bonnie",
       "Toy"
     ],
-    "attackType": "Continuous",
+    "attackType": "Single",
     "placements": 3,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
     "levels": [
       {
         "level": 1,
-        "damage": 40,
+        "damage": 50,
         "range": 12,
         "cd": 1,
         "cost": 1000
@@ -388,9 +388,9 @@
       },
       {
         "level": 4,
-        "damage": 75,
+        "damage": 110,
         "range": 20,
-        "cd": 0.75,
+        "cd": 0.6,
         "cost": 3000
       }
     ],
@@ -404,13 +404,13 @@
       "Freddy",
       "Toy"
     ],
-    "attackType": "Single",
+    "attackType": "Cone AOE 30",
     "placements": 3,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
     "levels": [
       {
         "level": 1,
-        "damage": 40,
+        "damage": 30,
         "range": 10,
         "cd": 2,
         "cost": 800
@@ -431,9 +431,9 @@
       },
       {
         "level": 4,
-        "damage": 100,
-        "range": 15,
-        "cd": 1.5,
+        "damage": 75,
+        "range": 14,
+        "cd": 1.25,
         "cost": 2000
       }
     ],
@@ -447,7 +447,7 @@
       "Chica",
       "Toy"
     ],
-    "attackType": "Explosion",
+    "attackType": "Circle AOE 8",
     "placements": 2,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
     "levels": [
@@ -487,7 +487,7 @@
     "imgNormal": "/fntd-legacy/img/units/mangle.png",
     "rarity": "secret",
     "typeTags": [],
-    "attackType": "Explosion",
+    "attackType": "Circle AOE 15",
     "placements": 2,
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
     "levels": [
@@ -536,30 +536,30 @@
     "levels": [
       {
         "level": 1,
-        "damage": 10,
+        "damage": 34,
         "range": 12,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 15000
       },
       {
         "level": 2,
         "damage": 12,
         "range": 14,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 25000
       },
       {
         "level": 3,
         "damage": 15,
         "range": 16,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 30000
       },
       {
         "level": 4,
-        "damage": 18,
+        "damage": 60,
         "range": 18,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 50000
       }
     ],
@@ -599,7 +599,7 @@
         "level": 4,
         "damage": 350,
         "range": 25,
-        "cd": 3,
+        "cd": 2.6,
         "cost": 25000
       }
     ],
@@ -684,7 +684,7 @@
       },
       {
         "level": 4,
-        "damage": 250,
+        "damage": 350,
         "range": 20,
         "cd": 1,
         "cost": 15000
@@ -703,9 +703,9 @@
     "levels": [
       {
         "level": 1,
-        "damage": 750,
+        "damage": 1000,
         "range": 30,
-        "cd": 10,
+        "cd": 6,
         "cost": 10000
       },
       {
@@ -724,9 +724,9 @@
       },
       {
         "level": 4,
-        "damage": 1500,
+        "damage": 2500,
         "range": 45,
-        "cd": 7,
+        "cd": 4.5,
         "cost": 25000
       }
     ],
@@ -810,7 +810,7 @@
       },
       {
         "level": 4,
-        "damage": 60,
+        "damage": 55,
         "range": 25,
         "cd": 0.3,
         "cost": 2200
@@ -871,7 +871,7 @@
     "levels": [
       {
         "level": 1,
-        "damage": 5,
+        "damage": 14,
         "range": 15,
         "cd": 0.75,
         "cost": 500
@@ -892,7 +892,7 @@
       },
       {
         "level": 4,
-        "damage": 14,
+        "damage": 40,
         "range": 20,
         "cd": 0.75,
         "cost": 1600
@@ -1035,7 +1035,7 @@
       "Chica",
       "Toy"
     ],
-    "attackType": "Explosion",
+    "attackType": "Circle AOE 5",
     "placements": 3,
     "obtainment": "Clan Season 1 Present (99.5%)",
     "levels": [
@@ -1084,7 +1084,7 @@
     "levels": [
       {
         "level": 1,
-        "damage": 40,
+        "damage": 42,
         "range": 11,
         "cd": 1,
         "cost": 700
@@ -1105,7 +1105,7 @@
       },
       {
         "level": 4,
-        "damage": 90,
+        "damage": 95,
         "range": 16,
         "cd": 0.6,
         "cost": 2000
@@ -1145,7 +1145,7 @@
       },
       {
         "level": 4,
-        "damage": 300,
+        "damage": 310,
         "range": 15,
         "cd": 2.5,
         "cost": 14000
@@ -1295,12 +1295,12 @@
       "Withered"
     ],
     "attackType": "Single",
-    "placements": 3,
+    "placements": 2,
     "obtainment": "Christmas Summons",
     "levels": [
       {
         "level": 1,
-        "damage": 55,
+        "damage": 58,
         "range": 20,
         "cd": 0.2,
         "cost": 14500
@@ -1321,8 +1321,8 @@
       },
       {
         "level": 4,
-        "damage": 120,
-        "range": 30,
+        "damage": 126,
+        "range": 27,
         "cd": 0.2,
         "cost": 40000
       }

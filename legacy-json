@@ -1584,4 +1584,60 @@
       }
     ]
   }
-]
+],
+  {
+    "name": "Frostborn Captain Foxy",
+    "imgNormal": "/fntd-legacy/img/units/black-ice-freddy.png",
+    "rarity": "nightmare",
+    "typeTags": [
+      "Foxy",
+      "Slow"
+    ],
+    "attackType": "Circle AoE 10",
+    "placements": 1,
+    "obtainment": "Christmas Presents 0.5%",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "blahaj placeholder text" }
+        ]
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "damage": 1000,
+        "range": 28,
+        "cd": 2.75,
+        "cost": 25000
+      },
+      {
+        "level": 2,
+        "damage": 1330,
+        "range": 30,
+        "cd": 2.5,
+        "cost": 35000
+      },
+      {
+        "level": 3,
+        "damage": 1740,
+        "range": 32,
+        "cd": 2.3,
+        "cost": 50000
+      },
+      {
+        "level": 4,
+        "damage": 2250,
+        "range": 35,
+        "cd": 2.1,
+        "cost": 62000
+      }
+    ],
+    "passives": [
+      {
+        "title": "Glacial Sting",
+        "text": "Attacks Slow enemies by 5% for 2s, increasing by 1% per second (20% max) so long as the enemy is within range."
+      }
+    ]
+  }

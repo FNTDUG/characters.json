@@ -135,34 +135,43 @@
     "attackType": "Single",
     "placements": 3,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG reduced from 34-85 -> 25-60" },
+          { "type": "buff",   "text": "• Costs reduced from 7.5k-35k -> 6k-12k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 34,
+        "damage": 25,
         "range": 18,
-        "cd": 0.2,
-        "cost": 7500
+        "cd": 0.3,
+        "cost": 6000
       },
       {
         "level": 2,
-        "damage": 15,
+        "damage": 35,
         "range": 20,
-        "cd": 0.2,
-        "cost": 15000
+        "cd": 0.25,
+        "cost": 7000
       },
       {
         "level": 3,
-        "damage": 20,
+        "damage": 45,
         "range": 23,
-        "cd": 0.2,
-        "cost": 25000
+        "cd": 0.25,
+        "cost": 9000
       },
       {
         "level": 4,
-        "damage": 85,
+        "damage": 60,
         "range": 26,
         "cd": 0.2,
-        "cost": 35000
+        "cost": 12000
       }
     ],
     "passives": []
@@ -304,37 +313,46 @@
       "Bonnie",
       "Withered"
     ],
-    "attackType": "Continuous",
-    "placements": 3,
+    "attackType": "Single",
+    "placements": 2,
     "obtainment": "Exclusive Present 1 (0.5%)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 85-170 -> 85-185" },
+          { "type": "buff",   "text": "• Costs reduced from 15k-50k -> 15k-45k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 25,
+        "damage": 85,
         "range": 22,
+        "cd": 0.2,
+        "cost": 15000
+      },
+      {
+        "level": 2,
+        "damage": 120,
+        "range": 24,
         "cd": 0.2,
         "cost": 20000
       },
       {
-        "level": 2,
-        "damage": 30,
-        "range": 28,
-        "cd": 0.2,
-        "cost": 35000
-      },
-      {
         "level": 3,
-        "damage": 40,
-        "range": 32,
+        "damage": 160,
+        "range": 26,
         "cd": 0.2,
-        "cost": 50000
+        "cost": 30000
       },
       {
         "level": 4,
-        "damage": 50,
-        "range": 35,
+        "damage": 185,
+        "range": 30,
         "cd": 0.2,
-        "cost": 70000
+        "cost": 45000
       }
     ],
     "passives": []
@@ -347,7 +365,7 @@
       "Bonnie",
       "Shadow"
     ],
-    "attackType": "AOE",
+    "attackType": "Full AoE",
     "placements": null,
     "obtainment": null,
     "levels": [],
@@ -490,34 +508,44 @@
     "attackType": "Circle AOE 15",
     "placements": 2,
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 100-250 -> 100-275" },
+          { "type": "buff",   "text": "• Range increased from 15-20 -> 15-24" },
+          { "type": "buff",   "text": "• Costs reduced from 10k-37.5k -> 9k-29k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
         "damage": 100,
         "range": 15,
         "cd": 1.5,
-        "cost": 12500
+        "cost": 9000
       },
       {
         "level": 2,
         "damage": 150,
         "range": 17,
         "cd": 1.25,
-        "cost": 30000
+        "cost": 12000
       },
       {
         "level": 3,
         "damage": 200,
         "range": 20,
         "cd": 1,
-        "cost": 40000
+        "cost": 18000
       },
       {
         "level": 4,
-        "damage": 250,
-        "range": 20,
+        "damage": 275,
+        "range": 24,
         "cd": 0.75,
-        "cost": 50000
+        "cost": 29000
       }
     ],
     "passives": []
@@ -530,37 +558,46 @@
       "Freddy",
       "Shadow"
     ],
-    "attackType": "AOE",
+    "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• RNG increased from 12-18 -> 15-22" },
+          { "type": "buff",   "text": "• Costs reduced from 15k-50k -> 10.5k-36k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 34,
-        "range": 12,
-        "cd": 0.2,
-        "cost": 15000
+        "damage": 35,
+        "range": 15,
+        "cd": 0.3,
+        "cost": 10500
       },
       {
         "level": 2,
-        "damage": 12,
-        "range": 14,
-        "cd": 0.2,
-        "cost": 25000
+        "damage": 45,
+        "range": 17,
+        "cd": 0.3,
+        "cost": 16000
       },
       {
         "level": 3,
-        "damage": 15,
-        "range": 16,
-        "cd": 0.2,
-        "cost": 30000
+        "damage": 55,
+        "range": 20,
+        "cd": 0.3,
+        "cost": 24000
       },
       {
         "level": 4,
-        "damage": 60,
-        "range": 18,
-        "cd": 0.2,
-        "cost": 50000
+        "damage": 70,
+        "range": 22,
+        "cd": 0.3,
+        "cost": 36000
       }
     ],
     "passives": []
@@ -570,37 +607,45 @@
     "imgNormal": "/fntd-legacy/img/units/balloon-boy.png",
     "rarity": "mythic",
     "typeTags": [],
-    "attackType": "Explosion",
+    "attackType": "Circle AoE 15",
     "placements": 3,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Costs reduced from 5k-20k -> 4k-14k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
         "damage": 200,
         "range": 12,
         "cd": 4,
-        "cost": 5000
+        "cost": 4000
       },
       {
         "level": 2,
         "damage": 250,
         "range": 15,
         "cd": 3.5,
-        "cost": 10000
+        "cost": 6000
       },
       {
         "level": 3,
         "damage": 300,
         "range": 18,
         "cd": 3,
-        "cost": 15000
+        "cost": 9000
       },
       {
         "level": 4,
         "damage": 350,
         "range": 25,
         "cd": 2.6,
-        "cost": 25000
+        "cost": 14000
       }
     ],
     "passives": []
@@ -823,36 +868,45 @@
     "imgNormal": "/fntd-legacy/img/units/plane-boy.png",
     "rarity": "secret",
     "typeTags": [],
-    "attackType": "Continuous",
+    "attackType": "Circle AoE 5",
     "placements": 2,
     "obtainment": "Purchasing and reaching Tier 30 on the Season 1 Premium Pass",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• Attack Type changed from Single to Circle AoE 5" },
+          { "type": "nerf",   "text": "• Damage decreased from 108-200 -> 70-135" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 35,
+        "damage": 70,
         "range": 25,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 25000
       },
       {
         "level": 2,
-        "damage": 45,
+        "damage": 85,
         "range": 30,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 40000
       },
       {
         "level": 3,
-        "damage": 60,
+        "damage": 105,
         "range": 35,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 70000
       },
       {
         "level": 4,
-        "damage": 65,
+        "damage": 135,
         "range": 40,
-        "cd": 0.05,
+        "cd": 0.2,
         "cost": 100000
       }
     ],
@@ -865,7 +919,7 @@
     "typeTags": [
       "Bonnie"
     ],
-    "attackType": "AOE",
+    "attackType": "Full AoE",
     "placements": 5,
     "obtainment": "Purchasing the Season 1 Premium Pass",
     "levels": [
@@ -949,7 +1003,7 @@
     "imgNormal": "/fntd-legacy/img/units/marionette-s-puppeteer.png",
     "rarity": "nightmare",
     "typeTags": [],
-    "attackType": "AOE",
+    "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "0.01% Chance in Summons",
     "levels": [
@@ -992,7 +1046,7 @@
       "Freddy",
       "Endo"
     ],
-    "attackType": "AOE",
+    "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "Clan Season 1 Present (0.5%)",
     "levels": [
@@ -1081,33 +1135,42 @@
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Christmas Summons",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG reduced from 40-90 -> 30-70" },
+          { "type": "nerf",   "text": "• CD reduced from 1-0.6 -> 1-0.7" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 42,
+        "damage": 30,
         "range": 11,
         "cd": 1,
         "cost": 700
       },
       {
         "level": 2,
-        "damage": 55,
+        "damage": 40,
         "range": 13,
         "cd": 0.9,
         "cost": 900
       },
       {
         "level": 3,
-        "damage": 70,
+        "damage": 55,
         "range": 14,
         "cd": 0.8,
         "cost": 1400
       },
       {
         "level": 4,
-        "damage": 95,
+        "damage": 70,
         "range": 16,
-        "cd": 0.6,
+        "cd": 0.7,
         "cost": 2000
       }
     ],
@@ -1154,7 +1217,7 @@
     "passives": []
   },
   {
-    "name": "Endo 0Tree",
+    "name": "Endo OTree",
     "imgNormal": "/fntd-legacy/img/units/endo-0tree.png",
     "rarity": "secret",
     "typeTags": [
@@ -1163,31 +1226,41 @@
     ],
     "attackType": "Support",
     "placements": 1,
-    "obtainment": "Battlepass (free)",
+    "obtainment": "Christmas 2026 Battlepass (free)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• RNG boost increased from +6%-+15% -> +6%-+25%" },
+          { "type": "buff",   "text": "• RNG increased from 18-24 -> 18-25" },
+          { "type": "nerf",   "text": "• Costs increased from 1.5k-4k -> 1.5k-5k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "rangeBoost": 8,
+        "rangeBoost": 6,
         "range": 18,
         "cost": 1500
       },
       {
         "level": 2,
-        "rangeBoost": 10,
+        "rangeBoost": 12,
         "range": 20,
         "cost": 2000
       },
       {
         "level": 3,
-        "rangeBoost": 12,
-        "range": 22,
-        "cost": 3000
+        "rangeBoost": 18,
+        "range": 23,
+        "cost": 3500
       },
       {
         "level": 4,
-        "rangeBoost": 15,
-        "range": 24,
-        "cost": 4000
+        "rangeBoost": 25,
+        "range": 25,
+        "cost": 5000
       }
     ],
     "passives": [
@@ -1204,9 +1277,18 @@
     "typeTags": [
       "Slow"
     ],
-    "attackType": "Cone AoE 50",
+    "attackType": "Cone AoE 35",
     "placements": 2,
     "obtainment": "Coin Summons",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Cone AoE changed from 50 -> 35" },
+          { "type": "nerf",   "text": "• Slow decreased from 20% -> 10%" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -1240,7 +1322,7 @@
     "passives": [
       {
         "title": "Slow",
-        "text": "Attacks slow enemies by 20% for 1 second."
+        "text": "Attacks slow enemies by 10% for 1 second."
       }
     ]
   },
@@ -1341,10 +1423,18 @@
     "attackType": "Line AoE 5",
     "placements": 3,
     "obtainment": "Robux Pack 2<br>Frost Present",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Slow decreased from 20% -> 10%" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 90,
+        "damage": 95,
         "range": 20,
         "cd": 1,
         "cost": 2500
@@ -1365,7 +1455,7 @@
       },
       {
         "level": 4,
-        "damage": 200,
+        "damage": 210,
         "range": 25,
         "cd": 0.8,
         "cost": 12000
@@ -1374,7 +1464,7 @@
     "passives": [
       {
         "title": "Icicles",
-        "text": "Attacks slow enemies by 20% for 2 second."
+        "text": "Attacks slow enemies by 10% for 2 second."
       }
     ]
   },
@@ -1386,43 +1476,55 @@
       "Frostbear",
       "Slow"
     ],
-    "attackType": "Cone AoE 65",
+    "attackType": "Cone AoE 40",
     "placements": 2,
-    "obtainment": "Battlepass (premium)",
+    "obtainment": "Christmas 2026 Battlepass (premium)",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Cone AoE changed from 65 -> 40" },
+          { "type": "buff",   "text": "• DMG increased from 60-90 -> 55-135" },
+          { "type": "nerf",   "text": "• RNG decreased from 20-25 -> 16-21" },
+          { "type": "buff",   "text": "• Costs reduced from 1.5k-6k -> 500-5k" },
+          { "type": "nerf",   "text": "• Slow decreased from 15% -> 12%" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 60,
-        "range": 20,
+        "damage": 55,
+        "range": 16,
         "cd": 1.2,
-        "cost": 1500
+        "cost": 500
       },
       {
         "level": 2,
-        "damage": 70,
-        "range": 22,
+        "damage": 60,
+        "range": 17,
         "cd": 1.1,
-        "cost": 2500
+        "cost": 1250
       },
       {
         "level": 3,
-        "damage": 80,
-        "range": 24,
+        "damage": 100,
+        "range": 19,
         "cd": 1,
-        "cost": 4000
+        "cost": 2750
       },
       {
         "level": 4,
-        "damage": 90,
-        "range": 25,
+        "damage": 135,
+        "range": 21,
         "cd": 1,
-        "cost": 6000
+        "cost": 5000
       }
     ],
     "passives": [
       {
         "title": "Slow",
-        "text": "Attacks slow enemies by 15% for 1 second."
+        "text": "Attacks slow enemies by 12% for 1 second."
       }
     ]
   },
@@ -1437,10 +1539,18 @@
     "attackType": "Cone AoE 90",
     "placements": 2,
     "obtainment": "Christmas Summons",
+    "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "buff",   "text": "• Level 2 cost reduced from 40k -> 35k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 550,
+        "damage": 625,
         "range": 22,
         "cd": 3,
         "cost": 30000
@@ -1449,19 +1559,19 @@
         "level": 2,
         "damage": 700,
         "range": 24,
-        "cd": 2.75,
-        "cost": 40000
+        "cd": 3,
+        "cost": 35000
       },
       {
         "level": 3,
         "damage": 850,
         "range": 26,
-        "cd": 2.5,
+        "cd": 2.75,
         "cost": 45000
       },
       {
         "level": 4,
-        "damage": 1000,
+        "damage": 1150,
         "range": 28,
         "cd": 2.5,
         "cost": 50000

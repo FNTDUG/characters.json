@@ -3,9 +3,6 @@
     "name": "Freddy",
     "imgNormal": "/fntd-legacy/img/units/freddy.png",
     "rarity": "uncommon",
-    "typeTags": [
-      "Freddy"
-    ],
     "attackType": "Single",
     "placements": 5,
     "obtainment": "50% Chance from Summons<br>Uncommon Present (50%)",
@@ -45,9 +42,6 @@
     "name": "Chica",
     "imgNormal": "/fntd-legacy/img/units/chica.png",
     "rarity": "uncommon",
-    "typeTags": [
-      "Chica"
-    ],
     "attackType": "Circle AOE 10",
     "placements": 3,
     "obtainment": "50% Chance from Summons<br>Uncommon Present (50%)",
@@ -87,9 +81,6 @@
     "name": "Foxy",
     "imgNormal": "/fntd-legacy/img/units/foxy.png",
     "rarity": "rare",
-    "typeTags": [
-      "Foxy"
-    ],
     "attackType": "Line AOE 5",
     "placements": 5,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
@@ -129,9 +120,6 @@
     "name": "Bonnie",
     "imgNormal": "/fntd-legacy/img/units/bonnie.png",
     "rarity": "mythic",
-    "typeTags": [
-      "Bonnie"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
@@ -180,10 +168,6 @@
     "name": "Withered Chica",
     "imgNormal": "/fntd-legacy/img/units/withered-chica.png",
     "rarity": "rare",
-    "typeTags": [
-      "Chica",
-      "Withered"
-    ],
     "attackType": "Single",
     "placements": 2,
     "obtainment": "Exclusive Present 1 (60%)",
@@ -223,10 +207,6 @@
     "name": "Withered Foxy",
     "imgNormal": "/fntd-legacy/img/units/withered-foxy.png",
     "rarity": "epic",
-    "typeTags": [
-      "Foxy",
-      "Withered"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Exclusive Present 1 (35%)",
@@ -266,10 +246,6 @@
     "name": "Withered Freddy",
     "imgNormal": "/fntd-legacy/img/units/withered-freddy.png",
     "rarity": "mythic",
-    "typeTags": [
-      "Freddy",
-      "Withered"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Exclusive Present 1 (4.5%)",
@@ -309,10 +285,6 @@
     "name": "Withered Bonnie",
     "imgNormal": "/fntd-legacy/img/units/withered-bonnie.png",
     "rarity": "secret",
-    "typeTags": [
-      "Bonnie",
-      "Withered"
-    ],
     "attackType": "Single",
     "placements": 2,
     "obtainment": "Exclusive Present 1 (0.5%)",
@@ -361,10 +333,6 @@
     "name": "Shadow Bonnie",
     "imgNormal": "/fntd-legacy/img/units/shadow-bonnie.png",
     "rarity": "nightmare",
-    "typeTags": [
-      "Bonnie",
-      "Shadow"
-    ],
     "attackType": "Full AoE",
     "placements": null,
     "obtainment": null,
@@ -375,10 +343,6 @@
     "name": "Toy Bonnie",
     "imgNormal": "/fntd-legacy/img/units/toy-bonnie.png",
     "rarity": "epic",
-    "typeTags": [
-      "Bonnie",
-      "Toy"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
@@ -418,10 +382,6 @@
     "name": "Toy Freddy",
     "imgNormal": "/fntd-legacy/img/units/toy-freddy.png",
     "rarity": "rare",
-    "typeTags": [
-      "Freddy",
-      "Toy"
-    ],
     "attackType": "Cone AOE 30",
     "placements": 3,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
@@ -461,10 +421,6 @@
     "name": "Toy Chica",
     "imgNormal": "/fntd-legacy/img/units/toy-chica.png",
     "rarity": "epic",
-    "typeTags": [
-      "Chica",
-      "Toy"
-    ],
     "attackType": "Circle AOE 8",
     "placements": 2,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
@@ -504,7 +460,6 @@
     "name": "Mangle",
     "imgNormal": "/fntd-legacy/img/units/mangle.png",
     "rarity": "secret",
-    "typeTags": [],
     "attackType": "Circle AOE 15",
     "placements": 2,
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
@@ -554,10 +509,6 @@
     "name": "Shadow Freddy",
     "imgNormal": "/fntd-legacy/img/units/shadow-freddy.png",
     "rarity": "secret",
-    "typeTags": [
-      "Freddy",
-      "Shadow"
-    ],
     "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
@@ -606,7 +557,6 @@
     "name": "Balloon Boy",
     "imgNormal": "/fntd-legacy/img/units/balloon-boy.png",
     "rarity": "mythic",
-    "typeTags": [],
     "attackType": "Circle AoE 15",
     "placements": 3,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
@@ -654,11 +604,6 @@
     "name": "Withered Golden Freddy",
     "imgNormal": "/fntd-legacy/img/units/withered-golden-freddy.png",
     "rarity": "secret",
-    "typeTags": [
-      "Freddy",
-      "Withered",
-      "Golden"
-    ],
     "attackType": "Single",
     "placements": 4,
     "obtainment": "Golden Present",
@@ -698,10 +643,6 @@
     "name": "Golden Freddy",
     "imgNormal": "/fntd-legacy/img/units/golden-freddy.png",
     "rarity": "mythic",
-    "typeTags": [
-      "Freddy",
-      "Golden"
-    ],
     "attackType": "Single",
     "placements": 2,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
@@ -741,7 +682,6 @@
     "name": "Puppet",
     "imgNormal": "/fntd-legacy/img/units/puppet.png",
     "rarity": "secret",
-    "typeTags": [],
     "attackType": "Single",
     "placements": 2,
     "obtainment": "Puppet Present",
@@ -782,10 +722,9 @@
     "imgNormal": "/fntd-legacy/img/units/endo.png",
     "rarity": "secret",
     "typeTags": [
-      "Endo",
       "Support"
     ],
-    "attackType": "Single",
+    "attackType": "No Type",
     "placements": 2,
     "obtainment": "Endo Present",
     "levels": [
@@ -825,9 +764,6 @@
     "name": "Endo 02",
     "imgNormal": "/fntd-legacy/img/units/endo-02.png",
     "rarity": "secret",
-    "typeTags": [
-      "Endo"
-    ],
     "attackType": "Single",
     "placements": 4,
     "obtainment": "Reaching Tier 30 in the Season 1 Premium Pass",
@@ -867,7 +803,6 @@
     "name": "Plane Boy",
     "imgNormal": "/fntd-legacy/img/units/plane-boy.png",
     "rarity": "secret",
-    "typeTags": [],
     "attackType": "Circle AoE 5",
     "placements": 2,
     "obtainment": "Purchasing and reaching Tier 30 on the Season 1 Premium Pass",
@@ -916,9 +851,6 @@
     "name": "Rockin Bonnie",
     "imgNormal": "/fntd-legacy/img/units/rockin-bonnie.png",
     "rarity": "secret",
-    "typeTags": [
-      "Bonnie"
-    ],
     "attackType": "Full AoE",
     "placements": 5,
     "obtainment": "Purchasing the Season 1 Premium Pass",
@@ -958,11 +890,6 @@
     "name": "Pirate Withered Foxy",
     "imgNormal": "/fntd-legacy/img/units/pirate-withered-foxy.png",
     "rarity": "secret",
-    "typeTags": [
-      "Foxy",
-      "Withered",
-      "Pirate"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Buying the Starter Pack for 249 Robux<br>Pirate Foxy Present",
@@ -1002,36 +929,45 @@
     "name": "Marionette's Puppeteer",
     "imgNormal": "/fntd-legacy/img/units/marionette-s-puppeteer.png",
     "rarity": "nightmare",
-    "typeTags": [],
-    "attackType": "Full AoE",
+    "attackType": "Line AoE 15",
     "placements": 2,
     "obtainment": "0.01% Chance in Summons",
+    "balanceChanges": [
+      {
+        "date": "12/26/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Attack Type changed from Full AoE to Line AoE 15" },
+          { "type": "buff",   "text": "• Damage increased from 300-800 -> 350-1050" },
+          { "type": "buff",   "text": "• Range increased from 15-21 -> 17-25" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 300,
-        "range": 15,
+        "damage": 350,
+        "range": 17,
         "cd": 2,
         "cost": 5000
       },
       {
         "level": 2,
-        "damage": 450,
-        "range": 17,
+        "damage": 500,
+        "range": 19,
         "cd": 2,
         "cost": 7000
       },
       {
         "level": 3,
-        "damage": 650,
-        "range": 19,
+        "damage": 750,
+        "range": 22,
         "cd": 2,
         "cost": 10000
       },
       {
         "level": 4,
-        "damage": 800,
-        "range": 21,
+        "damage": 1050,
+        "range": 25,
         "cd": 1.5,
         "cost": 15000
       }
@@ -1042,10 +978,6 @@
     "name": "Blighted Endo Freddy",
     "imgNormal": "/fntd-legacy/img/units/blighted-endo-freddy.png",
     "rarity": "nightmare",
-    "typeTags": [
-      "Freddy",
-      "Endo"
-    ],
     "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "Clan Season 1 Present (0.5%)",
@@ -1085,10 +1017,6 @@
     "name": "Baker Toy Chica",
     "imgNormal": "/fntd-legacy/img/units/baker-toy-chica.png",
     "rarity": "epic",
-    "typeTags": [
-      "Chica",
-      "Toy"
-    ],
     "attackType": "Circle AOE 5",
     "placements": 3,
     "obtainment": "Clan Season 1 Present (99.5%)",
@@ -1128,10 +1056,6 @@
     "name": "Festive Withered Foxy",
     "imgNormal": "/fntd-legacy/img/units/festive-withered-foxy.png",
     "rarity": "epic",
-    "typeTags": [
-      "Foxy",
-      "Withered"
-    ],
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Christmas Summons",
@@ -1180,7 +1104,6 @@
     "name": "Paper Elves",
     "imgNormal": "/fntd-legacy/img/units/paper-elves.png",
     "rarity": "mythic",
-    "typeTags": [],
     "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "Christmas Summons",
@@ -1217,14 +1140,13 @@
     "passives": []
   },
   {
-    "name": "Endo 0Tree",
+    "name": "Endo OTree",
     "imgNormal": "/fntd-legacy/img/units/endo-0tree.png",
     "rarity": "secret",
     "typeTags": [
-      "Endo",
       "Support"
     ],
-    "attackType": "Support",
+    "attackType": "No Type",
     "placements": 1,
     "obtainment": "Christmas 2026 Battlepass (free)",
     "balanceChanges": [
@@ -1330,9 +1252,6 @@
     "name": "Nutcracker Chica",
     "imgNormal": "/fntd-legacy/img/units/nutcracker-chica.png",
     "rarity": "secret",
-    "typeTags": [
-      "Chica"
-    ],
     "attackType": "Line AoE 5",
     "placements": 3,
     "obtainment": "Robux Pack 1<br>Nutcracker Present",
@@ -1372,41 +1291,61 @@
     "name": "Reindeer Withered Bonnie",
     "imgNormal": "/fntd-legacy/img/units/reindeer-withered-bonnie.png",
     "rarity": "secret",
-    "typeTags": [
-      "Bonnie",
-      "Withered"
-    ],
     "attackType": "Single",
-    "placements": 2,
+    "placements": 3,
     "obtainment": "Christmas Summons",
+        "balanceChanges": [
+      {
+        "date": "12/24/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Placements reduced from 3 -> 2" },
+          { "type": "nerf",   "text": "• RNG reduced from 30 -> 27" }
+        ]
+      },
+      {
+        "date": "12/25/26",
+        "changes": [
+          { "type": "buff",   "text": "• Placements increased from 2 -> 3" },
+          { "type": "nerf",   "text": "• RNG reduced from  27 -> 15" },
+          { "type": "buff",   "text": "• Costs reduced from 14.5k-40k -> 13k-30k" }
+        ]
+      },
+      {
+        "date": "12/26/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG decreased from 58-126 -> 50-115" },
+          { "type": "buff",   "text": "• RNG increased from 10-15 -> 13-21" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
-        "damage": 58,
-        "range": 20,
+        "damage": 50,
+        "range": 13,
         "cd": 0.2,
-        "cost": 14500
+        "cost": 13000
       },
       {
         "level": 2,
-        "damage": 75,
-        "range": 22,
+        "damage": 65,
+        "range": 15,
         "cd": 0.2,
-        "cost": 20000
+        "cost": 16000
       },
       {
         "level": 3,
-        "damage": 95,
-        "range": 25,
+        "damage": 85,
+        "range": 18,
         "cd": 0.2,
-        "cost": 30000
+        "cost": 22000
       },
       {
         "level": 4,
-        "damage": 126,
-        "range": 27,
+        "damage": 115,
+        "range": 21,
         "cd": 0.2,
-        "cost": 40000
+        "cost": 30000
       }
     ],
     "passives": []
@@ -1416,8 +1355,6 @@
     "imgNormal": "/fntd-legacy/img/units/freddy-frostbear.png",
     "rarity": "secret",
     "typeTags": [
-      "Freddy",
-      "Frostbear",
       "Slow"
     ],
     "attackType": "Line AoE 5",
@@ -1473,7 +1410,6 @@
     "imgNormal": "/fntd-legacy/img/units/dark-frostbear.png",
     "rarity": "secret",
     "typeTags": [
-      "Frostbear",
       "Slow"
     ],
     "attackType": "Cone AoE 40",
@@ -1488,6 +1424,12 @@
           { "type": "nerf",   "text": "• RNG decreased from 20-25 -> 16-21" },
           { "type": "buff",   "text": "• Costs reduced from 1.5k-6k -> 500-5k" },
           { "type": "nerf",   "text": "• Slow decreased from 15% -> 12%" }
+        ]
+      },
+      {
+        "date": "12/26/26",
+        "changes": [
+          { "type": "buff",   "text": "• Costs reduced from 500-5k -> 500-2k" }
         ]
       }
     ],
@@ -1504,21 +1446,21 @@
         "damage": 60,
         "range": 17,
         "cd": 1.1,
-        "cost": 1250
+        "cost": 1000
       },
       {
         "level": 3,
         "damage": 100,
         "range": 19,
         "cd": 1,
-        "cost": 2750
+        "cost": 1750
       },
       {
         "level": 4,
         "damage": 135,
         "range": 21,
         "cd": 1,
-        "cost": 5000
+        "cost": 2500
       }
     ],
     "passives": [
@@ -1533,7 +1475,6 @@
     "imgNormal": "/fntd-legacy/img/units/black-ice-freddy.png",
     "rarity": "nightmare",
     "typeTags": [
-      "Freddy",
       "Slow"
     ],
     "attackType": "Cone AoE 90",
@@ -1589,7 +1530,6 @@
     "imgNormal": "https://images.fntduserguide.com/placeholder-freddy.png",
     "rarity": "nightmare",
     "typeTags": [
-      "Foxy",
       "Slow"
     ],
     "attackType": "Circle AoE 10",
@@ -1629,6 +1569,81 @@
       {
         "title": "Glacial Sting",
         "text": "Attacks Slow enemies by 5% for 2s, increasing by 1% per second (20% max) so long as the enemy is within range."
+      }
+    ]
+  },
+  {
+    "name": "Bouncer",
+    "imgNormal": "https://images.fntduserguide.com/placeholder-freddy.png",
+    "rarity": "secret",
+    "typeTags": [
+      "Slow"
+    ],
+    "attackType": "Circle AoE 20",
+    "placements": 2,
+    "obtainment": "Christmas 2026 Endless",
+    "balanceChanges": [
+      {
+        "date": "12/26/26",
+        "changes": [
+          { "type": "buff",   "text": "• Attack Type changed from Single -> Cone AoE 20" },
+          { "type": "nerf",   "text": "• Rarity changed from Nightmare -> Secret" },
+          { "type": "nerf",   "text": "• DMG reduced from 40-105 -> 20-60" }
+        ]
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "damage": 20,
+        "range": 16,
+        "cd": 0.4,
+        "cost": 7000
+      },
+      {
+        "level": 2,
+        "damage": 25,
+        "range": 18,
+        "cd": 0.3,
+        "cost": 11000
+      },
+      {
+        "level": 3,
+        "damage": 40,
+        "range": 22,
+        "cd": 0.25,
+        "cost": 18000
+      },
+      {
+        "level": 4,
+        "damage": 60,
+        "range": 25,
+        "cd": 0.2,
+        "cost": 17000
+      }
+    ],
+    "passives": [
+      {
+        "title": "Freezing Point",
+        "text": "Attacks deal 5% slow for 1s that increases by 0.5% for each enemy within range, for a maximum of 12.5% Slow."
+      }
+    ]
+  },
+  {
+    "name": "Winter Soldier Bonnie",
+    "imgNormal": "https://images.fntduserguide.com/placeholder-freddy.png",
+    "rarity": "secret",
+    "typeTags": [
+      "Stun"
+    ],
+    "attackType": "Line AoE 3",
+    "placements": null,
+    "obtainment": "Christmas Present",
+    "levels": [],
+    "passives": [
+      {
+        "title": "Stun",
+        "text": "Attacks stun enemies for 0.3 seconds. Does not work on bosses."
       }
     ]
   }

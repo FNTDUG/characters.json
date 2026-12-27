@@ -1217,7 +1217,7 @@
     "passives": []
   },
   {
-    "name": "Endo OTree",
+    "name": "Endo 0Tree",
     "imgNormal": "/fntd-legacy/img/units/endo-0tree.png",
     "rarity": "secret",
     "typeTags": [
@@ -1583,11 +1583,10 @@
         "text": "Attacks slow enemies by 25% for 1.5 seconds."
       }
     ]
-  }
-],
+  },
   {
     "name": "Frostborn Captain Foxy",
-    "imgNormal": "/fntd-legacy/img/units/black-ice-freddy.png",
+    "imgNormal": "https://images.fntduserguide.com/placeholder-freddy.png",
     "rarity": "nightmare",
     "typeTags": [
       "Foxy",
@@ -1596,14 +1595,6 @@
     "attackType": "Circle AoE 10",
     "placements": 1,
     "obtainment": "Christmas Presents 0.5%",
-    "balanceChanges": [
-      {
-        "date": "12/24/26",
-        "changes": [
-          { "type": "buff",   "text": "blahaj placeholder text" }
-        ]
-      }
-    ],
     "levels": [
       {
         "level": 1,
@@ -1641,3 +1632,4 @@
       }
     ]
   }
+]

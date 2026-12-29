@@ -6,6 +6,14 @@
     "attackType": "Single",
     "placements": 5,
     "obtainment": "50% Chance from Summons<br>Uncommon Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Placements reduced from 8 -> 5" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -81,9 +89,19 @@
     "name": "Foxy",
     "imgNormal": "/fntd-legacy/img/units/foxy.png",
     "rarity": "rare",
-    "attackType": "Line AOE 5",
-    "placements": 5,
+    "attackType": "Line AoE 5",
+    "placements": 4,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• Attack type changed from single -> Line AoE 5" },
+          { "type": "buff",   "text": "• RNG increased from 10 -> 12" },
+          { "type": "nerf",   "text": "• Placements reduced from 5 -> 4" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -249,34 +267,43 @@
     "attackType": "Single",
     "placements": 3,
     "obtainment": "Exclusive Present 1 (4.5%)",
+    "balanceChanges": [
+      {
+        "date": "12/27/26",
+        "changes": [
+          { "type": "buff",   "text": "• RNG increased from 15-20 -> 15-22" },
+          { "type": "nerf",   "text": "• Costs reduced from 5k-25k -> 7k-31k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
         "damage": 48,
         "range": 15,
         "cd": 0.2,
-        "cost": 5000
+        "cost": 7000
       },
       {
         "level": 2,
         "damage": 18,
-        "range": 15,
+        "range": 17,
         "cd": 0.2,
-        "cost": 10000
+        "cost": 11000
       },
       {
         "level": 3,
         "damage": 25,
-        "range": 20,
+        "range": 19,
         "cd": 0.2,
-        "cost": 15000
+        "cost": 20000
       },
       {
         "level": 4,
         "damage": 102,
-        "range": 20,
+        "range": 22,
         "cd": 0.2,
-        "cost": 25000
+        "cost": 31000
       }
     ],
     "passives": []
@@ -346,6 +373,16 @@
     "attackType": "Single",
     "placements": 3,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 75 -> 110" },
+          { "type": "buff",   "text": "• CD reduced from 0.75 -> 0.6" },
+          { "type": "nerf",   "text": "• Total Cost incrased from 32k -> 90k" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -382,9 +419,17 @@
     "name": "Toy Freddy",
     "imgNormal": "/fntd-legacy/img/units/toy-freddy.png",
     "rarity": "rare",
-    "attackType": "Cone AOE 30",
+    "attackType": "Cone AoE 30",
     "placements": 3,
     "obtainment": "30% Chance from Summons<br>Rare Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• Attack type changed from Single -> Cone AoE 30" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -421,9 +466,17 @@
     "name": "Toy Chica",
     "imgNormal": "/fntd-legacy/img/units/toy-chica.png",
     "rarity": "epic",
-    "attackType": "Circle AOE 8",
+    "attackType": "Circle AoE 8",
     "placements": 2,
     "obtainment": "17.74% Chance from Summons<br>Epic Present (50%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• Circle AoE changed from 5 -> 8" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -514,6 +567,13 @@
     "obtainment": "0.25% Chance from Summons<br>Secret Present (50%)",
     "balanceChanges": [
       {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG decreased from 61 -> 60" },
+          { "type": "nerf",   "text": "• CD increased from 0.2 -> 0.3" }
+        ]
+      },
+      {
         "date": "12/24/26",
         "changes": [
           { "type": "buff",   "text": "• RNG increased from 12-18 -> 15-22" },
@@ -562,9 +622,16 @@
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
     "balanceChanges": [
       {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• CD reduced from 3 -> 2.6" },
+          { "type": "buff",   "text": "• Total upgrade cost reduced from 50k -> 40k" }
+        ]
+      },
+      {
         "date": "12/24/26",
         "changes": [
-          { "type": "nerf",   "text": "• Costs reduced from 5k-20k -> 4k-14k" }
+          { "type": "buff",   "text": "• Costs reduced from 5k-20k -> 4k-14k" }
         ]
       }
     ],
@@ -646,6 +713,14 @@
     "attackType": "Single",
     "placements": 2,
     "obtainment": "2% Chance from Summons<br>Mythic Present (33.33%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 250 -> 350" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -685,6 +760,15 @@
     "attackType": "Single",
     "placements": 2,
     "obtainment": "Puppet Present",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 1.5k -> 2.5k" },
+          { "type": "buff",   "text": "• CD reduced from 7 -> 4.5" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -767,6 +851,14 @@
     "attackType": "Single",
     "placements": 4,
     "obtainment": "Reaching Tier 30 in the Season 1 Premium Pass",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG decreased from 60 -> 55" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -934,11 +1026,31 @@
     "obtainment": "0.01% Chance in Summons",
     "balanceChanges": [
       {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "nerf",   "text": "• Placement price increased from 5k -> 12k" },
+          { "type": "nerf",   "text": "• Total upgrade cost increased from 32k -> 90k" }
+        ]
+      },
+      {
         "date": "12/26/26",
         "changes": [
           { "type": "nerf",   "text": "• Attack Type changed from Full AoE to Line AoE 15" },
           { "type": "buff",   "text": "• Damage increased from 300-800 -> 350-1050" },
           { "type": "buff",   "text": "• Range increased from 15-21 -> 17-25" }
+        ]
+      },
+      {
+        "date": "12/27/26",
+        "changes": [
+          { "type": "buff",   "text": "• CD decreased from 2-1.5 -> 2-0.8" }
+        ]
+      },
+      {
+        "date": "12/27/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG decreased from 350-1050 -> 350-850" },
+          { "type": "nerf",   "text": "• CD increased from 2-0.8 -> 2-1.1" }
         ]
       }
     ],
@@ -952,23 +1064,23 @@
       },
       {
         "level": 2,
-        "damage": 500,
+        "damage": 450,
         "range": 19,
-        "cd": 2,
+        "cd": 1.5,
         "cost": 7000
       },
       {
         "level": 3,
-        "damage": 750,
+        "damage": 600,
         "range": 22,
-        "cd": 2,
+        "cd": 1.3,
         "cost": 10000
       },
       {
         "level": 4,
-        "damage": 1050,
+        "damage": 850,
         "range": 25,
-        "cd": 1.5,
+        "cd": 1.1,
         "cost": 15000
       }
     ],
@@ -981,6 +1093,15 @@
     "attackType": "Full AoE",
     "placements": 2,
     "obtainment": "Clan Season 1 Present (0.5%)",
+    "balanceChanges": [
+      {
+        "date": "12/23/26",
+        "changes": [
+          { "type": "nerf",   "text": "• DMG decreased from 136 -> 110" },
+          { "type": "nerf",   "text": "• RNG decreased from 25 -> 22" }
+        ]
+      }
+    ],
     "levels": [
       {
         "level": 1,
@@ -1590,6 +1711,13 @@
           { "type": "nerf",   "text": "• Rarity changed from Nightmare -> Secret" },
           { "type": "nerf",   "text": "• DMG reduced from 40-105 -> 20-60" }
         ]
+      },
+      {
+        "date": "12/27/26",
+        "changes": [
+          { "type": "buff",   "text": "• DMG increased from 20-60 -> 20-85" },
+          { "type": "buff",   "text": "• Freezing Point passive changed: 5%-12.5% slow that increases by 0.5% for each enemy within range -> 5%-20% slow depending on enemy distance." }
+        ]
       }
     ],
     "levels": [
@@ -1602,21 +1730,21 @@
       },
       {
         "level": 2,
-        "damage": 25,
+        "damage": 35,
         "range": 18,
         "cd": 0.3,
         "cost": 11000
       },
       {
         "level": 3,
-        "damage": 40,
+        "damage": 55,
         "range": 22,
         "cd": 0.25,
         "cost": 18000
       },
       {
         "level": 4,
-        "damage": 60,
+        "damage": 85,
         "range": 25,
         "cd": 0.2,
         "cost": 17000
@@ -1625,7 +1753,7 @@
     "passives": [
       {
         "title": "Freezing Point",
-        "text": "Attacks deal 5% slow for 1s that increases by 0.5% for each enemy within range, for a maximum of 12.5% Slow."
+        "text": "Enemies around Bouncer are inflicted with 5% to 20% [Slow] depending on how close the Enemy is to Bouncer (+5% slow for every 15% Range)."
       }
     ]
   },

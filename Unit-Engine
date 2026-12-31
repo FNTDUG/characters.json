@@ -3029,7 +3029,9 @@
           "Dark/Fire/Light": "https://images.fntduserguide.com/dark%3Afire%3Alight.png",
           "Dark/Electricity": "https://images.fntduserguide.com/dark%3Aelec.png",
           "Fire/Light": "https://lh3.googleusercontent.com/d/13sGi9mmaxDOZ9qq_yhHVEn87l0-ibrQV=w500?authuser=0",
-          "Rust/Electricity": "https://images.fntduserguide.com/rustelement.webp"
+          "Rust/Electricity": "https://images.fntduserguide.com/rustelement.webp",
+          "Fire/Nature": "https://images.fntduserguide.com/fireelement.webp",
+          "Nature/Light": "https://images.fntduserguide.com/lightelement.webp"
         };
 
         function getElementIcon(elementName) {
@@ -3059,7 +3061,9 @@
         "Dark/Fire/Light": "+3% DMG, -3% CD, & 3% burn/second",
         "Dark/Electricity": "+3% DMG & -1% CD to all units within range (capts at -15%)",
         "Fire/Light": "-3% CD & 3% burn/second",
-        "Rust/Electricity": "+6% DMG, +3% CD & -1% CD to all units within range (caps at -15%)"
+        "Rust/Electricity": "+6% DMG, +3% CD & -1% CD to all units within range (caps at -15%)",
+        "Fire/Nature": "All attacks apply burn for 3% DMG/second & +1 Stock per placement.",
+        "Nature/Light": "+1 Stock per placement & -3% CD."
       };
         
       
@@ -4702,15 +4706,22 @@
           ["dj_red",            "DJ 101bit: Red Track (+20% DMG per stack)",                                 { dmgMult: 1.20, stackKey: "djredStacks", maxStacks: 4}],
           ["dj_green",          "DJ 101bit: Green Track (+25% RNG per stack)",                               { rngMult: 1.20, stackKey: "djgreenStacks", maxStacks: 4}],
           ["endo_01",           "Endo 01: Endo CPU (+15% DMG)",                                              { dmgMult: 1.15 }],
-          ["ennard_mid",      "Ennard: Max Middle Path (+15% DMG & +20% RNG)",                               { dmgMult: 1.15, rngMult: 1.20}],
-          ["ennard_sync",      "Ennard: Sycned Unit (+20% DMG & -5% CD)",                               { dmgMult: 1.20, singlePlacement: true}],
-          ["ennard_bot",      "Ennard: Max Bottom Path (+15% DMG & -5% CD)",                               { dmgMult: 1.15, cdMult: 0.95}],
+          ["ennard_mid",        "Ennard: Max Middle Path (+15% DMG & +20% RNG)",                               { dmgMult: 1.15, rngMult: 1.20}],
+          ["ennard_sync",       "Ennard: Sycned Unit (+20% DMG & -5% CD)",                               { dmgMult: 1.20, singlePlacement: true}],
+          ["ennard_bot",        "Ennard: Max Bottom Path (+15% DMG & -5% CD)",                               { dmgMult: 1.15, cdMult: 0.95}],
+          ["everlight",         "Evergreen Knight Lefty: String Lights (+10% DMG)",                               { dmgMult: 1.10}],
+          ["everred",         "Evergreen Knight Lefty: Red Tree (+35% DMG)",                               { dmgMult: 1.35}],
+          ["evergold",         "Evergreen Knight Lefty: Gold Tree (+20% RNG)",                               { rngMult: 1.20 }],
+          ["evergreen",         "Evergreen Knight Lefty: Greeb Tree (-15% CD)",                               { cdMult: 0.85 }],
           ["funtime",           "Funtime Foxy: Showtime! (Averaged, +12.86% DMG/RNG)",                      { dmgMult: 1.1286, rngMult: 1.1286 }],
           ["glitch_t2bot",      "Glitchtrap: Bottom Path Tier 2 (10% DMG & 10% RNG)",                      { dmgMult: 1.10, rngMult: 1.10 }],
           ["glitch_mindcontrol","Glitchtrap: Digital Mind Control (55% DMG, 20% RNG, & -10% CD)",          { dmgMult: 1.55, rngMult: 1.20, cdMult: 0.90 }],
           ["golden_blessing",   "Golden Cupcake: Golden Blessing (+10% DMG & +6% RNG per stack)",           { dmgMult: 1.10, rngMult: 1.06, stackKey: "goldenBlessingStacks", maxStacks: 3 }],
           ["gf_t1",             "Golden Freddy: Middle Path Tier 2 (+10% DMG)",                             { dmgMult: 1.10}],
           ["gf_mid",            "Golden Freddy: Max Middle Path (+30% DMG & +15% RNG)",                    { dmgMult: 1.30, rngMult: 1.15}],
+          ["grate1",            "Grateful Circus Baby: Turkey Incoming! 1 Fire/Nature (+5% DMG)",                    { dmgMult: 1.05, singlePlacement: true}],
+          ["grate3",            "Grateful Circus Baby: Turkey Incoming! 3 Fire/Nature (+15% DMG)",                    { dmgMult: 1.15, singlePlacement: true}],
+          ["grate5",            "Grateful Circus Baby: Turkey Incoming! 5 Fire/Nature (+25% DMG)",                    { dmgMult: 1.25, singlePlacement: true}],
           ["hacked",            "Hacker King RWQFSFASXC: Decode (+10% DMG)",                              { dmgMult: 1.10, duration: 8, cd: 45 }],
           ["hagged",            "Hag Withered Chica: Debilitating Toxin (+15% DMG)",                      { dmgMult: 1.15, duration: 3, cd: 7.5, cdboostable: "true" }],
           ["handunitdmg",       "Handunit: Helping Hand (+50% DMG per stack)",                              { dmgMult: 1.50, stackKey: "handunitdmgStacks", maxStacks: 4 }],
@@ -4770,6 +4781,7 @@
             ["chipper_nature", "Chipper: Stock Stacker (+1.5% DMG, +1.5% RNG per stack) [Nature only]", { dmgMult: 1.015, rngMult: 1.015, stackKey: "chippernatureStacks", maxStacks: 20, elements: ["Nature"] }],
             ["lumber",         "Chipper: Lumber Co. (+20% DMG) [Nature only]",                          { dmgMult: 1.20, elements: ["Nature"] }],
             ["gaia_domain",    "Gaia Chica: Growmain Expansion (+30% DMG, -10% CD) [Nature only]",      { dmgMult: 1.60, cdMult: 0.90, duration: 45, cd: 90, elements: ["Nature"] }],
+            ["gratenature",    "Grateful Circus Baby: Holiday Tradition (+50% DMG & +15% RNG) [Nature only]",                    { dmgMult: 1.50, rngMult: 1.15, elements: ["Nature"], cd: 30, duration: 30, uptime: false }],
             ["lily_fox",       "White Lily Toy Foxy: Fae's Blessing (+20% DMG, +10% RNG) [Nature only]",{ dmgMult: 1.20, rngMult: 1.10, duration: 10, cd: 30, stackKey: "lilyStacks", maxStacks: 4, elements: ["Nature"] }]
           );
         }
@@ -4815,6 +4827,7 @@
           BOOST_OPTIONS.push(
             ["aqua_elec",         "Aqua Strike Toy Chica (+10% DMG) [Electricity only]",                         { dmgMult: 1.10, elements: ["Electricity"] }],
             ["babyb",             "Circus Baby: Overcharge (+25% DMG) [Electricity only]",                       { dmgMult: 1.25, elements: ["Electricity"] }],
+            ["disendo",           "Distorted Bond Endo 02.1: Charged Field (+25% DMG) [Electricity only]",                    { dmgMult: 1.25, elements: ["Electricity"] }],
             ["ennard_base",      "Ennard: Base Effect (+15% DMG & -10% CD) [Electricity only]",                 { dmgMult: 1.15, cdMult: 0.90, elements: ["Electricity"] }],
             ["ennard_top",       "Ennard: Max Top Path (+30% DMG)",                                           { dmgMult: 1.30, duration: 7, cd: 10, elements: ["Electricity"] }],
             ["witch_ability",     "Witch of the Sea Scrapbaby: Brace the Storm (+60% DMG) [Water & Electricity only]", { dmgMult: 1.60, duration: 30, cd: 60, elements: ["Electricity"] }],
@@ -4841,6 +4854,7 @@
         if (unitHasElement(unit, "fire")) {
           BOOST_OPTIONS.push(
             ["aqua_water", "Aqua Strike Toy Chica (+25% DMG) [Fire only]", { dmgMult: 1.25, elements: ["Fire"] }],
+            ["gratefire",    "Grateful Circus Baby: Holiday Tradition (+50% DMG & +15% RNG) [Fire only]",                    { dmgMult: 1.50, rngMult: 1.15, elements: ["Fire"], cd: 30, duration: 30, uptime: false }],
             ["pyro_bonnie","Pyro Spring Bonnie (+4% DMG per stack) [Fire only]", { dmgMult: 1.04, stackKey: "pyrobonnieStacks", maxStacks: 10, elements: ["Fire"] }],
             ["sping_base", "Springtrap: Base Effect (+15% DMG) [Fire only]", { dmgMult: 1.15, elements: ["Fire"] }],
             ["sping_t2", "Springtrap: Top Path Tier 2 (+10% DMG) [Fire only]", { dmgMult: 1.10, elements: ["Fire"] }],
@@ -5773,6 +5787,7 @@
           "anniversary": "Anniversary",
           "anti-regen": "Anti-Regen",
           "astral":     "Astral",
+          "baby": "Baby",
           "bleed":      "Bleed",
           "bonnie":     "Bonnie",
           "boss knockback": "Boss Knockback",
@@ -5783,11 +5798,13 @@
           "cupcake":    "Cupcake",
           "dreamer":    "Dreamer",
           "death":      "Death",
+          "endo":     "Endo",
           "foxy":       "Foxy",
           "freddy":     "Freddy",
           "golden":     "Golden",
           "halloween25": "Halloween25",
           "halloween26": "Halloween26",
+          "handunit":   "Handunit",
           "income":     "Income",
           "knockback":  "Knockback",
           "lolbit":     "Lolbit",
@@ -5798,6 +5815,7 @@
           "pirate":     "Pirate",
           "poison":     "Poison",
           "purple guy": "Purple Guy",
+          "puppet":   "Puppet",
           "rockstar":   "Rockstar",
           "rooted":     "Rooted",
           "scarred":    "Scarred",
@@ -7964,6 +7982,7 @@
           "Anniversary",
           "Anti-Regen",
           "Astral",
+          "Baby"
           "Bleed",
           "Bonnie",
           "Boss Knockback",
@@ -7974,11 +7993,13 @@
           "Cupcake",
           "Death",
           "Dreamer",
+          "Endo",
           "Foxy",
           "Freddy",
           "Golden",
           "Halloween25",
           "Halloween26",
+          "Handunit",
           "Income",
           "Knockback",
           "Lolbit",
@@ -7988,6 +8009,7 @@
           "Nightmare",
           "Pirate",
           "Poison",
+          "Puppet",
           "Purple Guy",
           "Rockstar",
           "Rooted",

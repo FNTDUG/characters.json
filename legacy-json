@@ -1764,15 +1764,83 @@
     "typeTags": [
       "Stun"
     ],
-    "attackType": "Line AoE 3",
-    "placements": null,
+    "attackType": "Line AoE 5",
+    "placements": 1,
     "obtainment": "Christmas Present",
-    "levels": [],
+  "levels": [
+    {
+      "level": 1,
+      "cost": 7500,
+      "damage": 500,
+      "cd": 2.5,
+      "range": 20
+    },
+    {
+      "level": 2,
+      "cost": 9000,
+      "damage": 650,
+      "cd": 2.5,
+      "range": 22
+    },
+    {
+      "level": 3,
+      "cost": 11000,
+      "damage": 800,
+      "cd": 2.25,
+      "range": 24
+    },
+    {
+      "level": 4,
+      "cost": 14000,
+      "damage": 1000,
+      "cd": 2,
+      "range": 25
+    }
+  ],
     "passives": [
       {
         "title": "Stun",
         "text": "Attacks stun enemies for 0.3 seconds. Does not work on bosses."
       }
     ]
-  }
+  },
+  {
+  "name": "Firework Freddy",
+  "imgNormal": "https://images.fntduserguide.com/placeholder-freddy.png",
+  "rarity": "secret",
+  "placements": 4,
+  "attackType": "Circle AoE 27",
+  "obtainment": "New Years 2027 Exclusive",
+  "levels": [
+    {
+      "level": 1,
+      "cost": 400,
+      "damage": 65,
+      "cd": 3.6,
+      "range": 13
+    },
+    {
+      "level": 2,
+      "cost": 800,
+      "damage": 75,
+      "cd": 3,
+      "range": 17
+    },
+    {
+      "level": 3,
+      "cost": 1700,
+      "damage": 95,
+      "cd": 2.6,
+      "range": 20
+    },
+    {
+      "level": 4,
+      "cost": 2027,
+      "damage": 115,
+      "cd": 2,
+      "range": 24
+    }
+  ],
+  "passives": []
+}
 ]

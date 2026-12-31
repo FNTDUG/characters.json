@@ -31662,7 +31662,7 @@
   "rarity": "secret",
   "typeMain": "Midgame-Endgame",
   "typeTags": [
-    "Circle",
+    "Poison",
     "Handunit"
   ],
   "element": "Nature",
@@ -31758,7 +31758,7 @@
     "Poison",
     "Chica"
   ],
-  "element": "Rust/Nature",
+  "element": "Nature/Rust",
   "placements": 2,
   "attackType": "Cone",
   "obtainment": "Boss Raids Present 2 (80%)",
@@ -31997,7 +31997,7 @@
     "Anti-Regen",
     "Freddy"
   ],
-  "element": "Water/Dark",
+  "element": "Dark/Water",
   "placements": 1,
   "attackType": "Mutli",
   "obtainment": "Christmas 2026 Event Quest",
@@ -32488,7 +32488,7 @@
   ],
   "element": "Neutral",
   "placements": 1,
-  "attackType": "",
+  "attackType": "Multi",
   "obtainment": "Christmas 2026 Event Pass",
   "levels": [
     {
@@ -32551,7 +32551,7 @@
       "level": 8,
       "cost": 13000,
       "damage": 2300,
-      "type": "Line",
+      "type": "Circle",
       "cd": 2.5,
       "range": 31
     }

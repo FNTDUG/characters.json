@@ -305,13 +305,18 @@
 
 <script>
 var UPDATED_UNITS = [
-"Gaia Chica",
-"Mad Doctor Lolbit",
-"Patient White Rabbit",
-"Malachite Foxy",
-"Phantom Withered Chica",
-"El Chip",
-"Music Man"
+"Grateful Circus Baby",
+"Distorted Bond Endo 02.1",
+"All Seeing Anomaly Nightmare Bonnie",
+"Bacteriophage Handunit",
+"Gluttonous Baked Chica",
+"Entity 002 Nightmarionne",
+"Black Ice Freddy",
+"Evergreen Knight Lefty",
+"Candy Soldier Funtime Chica",
+"Withered Gingerbread Freddy",
+"The Chimney Thieves"
+
 ];
 
 var UNITS_JSON_URL = 'https://raw.githubusercontent.com/FNTDUG/characters.json/refs/heads/main/json';
